@@ -1,0 +1,6 @@
+arm,description,pop_auc,pop_lo,pop_hi,ulira_auc,u_lo,u_hi,ulira_tpr_at5fpr,n_pat_auc_ge_075,median_pat_auc,auroc_mean,auroc_sd,brier_mean,brier_sd,slope_mean,slope_sd,citl_mean,citl_sd,auc_gap_sex_mean,auc_gap_sex_sd,eo_gap_sex_mean,eo_gap_sex_sd,eo_gap_age_mean,eo_gap_age_sd,retained_mean_abs_dp_vs_exact
+orig,No removal (reference),0.548,0.483,0.613,0.772,0.724,0.818,0.356,10,0.758,0.842,0.012,0.167,0.009,0.526,0.039,0.034,0.109,-0.035,0.029,0.398,0.112,0.118,0.053,0.0663
+exact,Exact federated retraining without R_p,0.46,0.394,0.523,0.524,0.461,0.585,0.056,1,0.504,0.847,0.011,0.163,0.009,0.544,0.039,0.052,0.095,-0.02,0.019,0.401,0.091,0.117,0.05,0.0
+exact_site,"Exact retraining, site A record only (linkage missed)",0.513,0.45,0.577,0.72,0.664,0.772,0.294,7,0.583,0.846,0.01,0.163,0.008,0.546,0.037,0.049,0.084,-0.03,0.024,0.384,0.088,0.122,0.055,0.0635
+approx,"Approximate: gradient ascent + 5 repair rounds, both sites",0.508,0.443,0.572,0.652,0.589,0.708,0.244,6,0.644,0.842,0.01,0.168,0.009,0.504,0.036,0.061,0.108,-0.03,0.03,0.423,0.115,0.112,0.055,0.0648
+approx_site,"Approximate, site A record only (linkage missed)",0.528,0.463,0.593,0.728,0.673,0.777,0.319,6,0.642,0.841,0.011,0.168,0.009,0.506,0.037,0.055,0.107,-0.032,0.029,0.416,0.114,0.113,0.053,0.0655
